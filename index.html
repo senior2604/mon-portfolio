@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Développeur Web & Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Accueil</a>
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Salut, je suis <span class="gradient-text">Senior NOMAGNON</span>
+                </h1>
+                <p class="hero-subtitle">Développeur Web & Designer passionné</p>
+                <p class="hero-description">
+                    Je crée des expériences numériques modernes et engageantes 
+                    pour transformer vos idées en réalité digitale.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Voir mes projets
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i>
+                        Me contacter
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-elements">
+                    <div class="floating-icon"><i class="fab fa-html5"></i></div>
+                    <div class="floating-icon"><i class="fab fa-css3-alt"></i></div>
+                    <div class="floating-icon"><i class="fab fa-js-square"></i></div>
+                    <div class="floating-icon"><i class="fab fa-react"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                À propos de moi
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Passionné par le développement web et le design, je transforme 
+                        les idées en expériences numériques exceptionnelles. Mon approche 
+                        combine créativité et expertise technique pour créer des solutions 
+                        sur mesure.
+                    </p>
+                    <p>
+                        Avec une solide expérience dans le développement front-end et 
+                        back-end, je maîtrise les dernières technologies pour offrir 
+                        des performances optimales et une expérience utilisateur remarquable.
+                    </p>
+                    <div class="skills-highlight">
+                        <h3>Mes spécialités :</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">
+                                <i class="fas fa-code"></i>
+                                Développement Web
+                            </span>
+                            <span class="skill-tag">
+                                <i class="fas fa-palette"></i>
+                                Design UI/UX
+                            </span>
+                            <span class="skill-tag">
+                                <i class="fas fa-mobile-alt"></i>
+                                Responsive Design
+                            </span>
+                            <span class="skill-tag">
+                                <i class="fas fa-server"></i>
+                                Applications Web
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-laptop-code"></i> Frontend</h4>
+                            <ul class="skill-list">
+                                <li>HTML5 & CSS3</li>
+                                <li>JavaScript (ES6+)</li>
+                                <li>React & Vue.js</li>
+                                <li>Sass & Tailwind</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-database"></i> Backend</h4>
+                            <ul class="skill-list">
+                                <li>PHP & Laravel</li>
+                                <li>Node.js</li>
+                                <li>MySQL & MongoDB</li>
+                                <li>API REST</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-paint-brush"></i> Design</h4>
+                            <ul class="skill-list">
+                                <li>Adobe Creative Suite</li>
+                                <li>Figma & Sketch</li>
+                                <li>Branding</li>
+                                <li>Print Design</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Portfolio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                Mes Réalisations
+            </h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Sites Web</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="app">Applications</button>
+            </div>
+            <div class="portfolio-grid">
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=400&h=250&fit=crop" alt="Chez Pascaline">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="https://senior2604.github.io/chez-pascaline/" class="action-btn" title="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="https://github.com/senior2604/chez-pascaline.git" class="action-btn" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Site Web</div>
+                        <h3 class="project-title">Chez Pascaline</h3>
+                        <p class="project-description">
+                            Site vitrine moderne pour un restaurant avec système de 
+                            réservation en ligne et présentation interactive du menu.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="images/ecole.jpg" alt="École Excellence" width="400" height="250">
+
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="https://senior2604.github.io/ecole-excellence/" class="action-btn" title="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="https://github.com/senior2604/ecole-excellence.git" class="action-btn" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Site Web</div>
+                        <h3 class="project-title">École Excellence</h3>
+                        <p class="project-description">
+                            Plateforme éducative complète avec gestion des programmes, 
+                            inscriptions en ligne et espace parents-élèves.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="app">
+                    <div class="project-image">
+                        <img src="images/ecomerce.jpg" alt="Levi-Stone Wear">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" title="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="action-btn" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">E-commerce</div>
+                        <h3 class="project-title">Levi-Stone Wear</h3>
+                        <p class="project-description">
+                            Boutique en ligne complète avec panier, paiement sécurisé 
+                            et interface d'administration avancée.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                Restons en contact
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Parlons de votre projet</h3>
+                    <p>
+                        Vous avez un projet en tête ? Je serais ravi de discuter 
+                        avec vous et de voir comment nous pouvons collaborer pour 
+                        le concrétiser.
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/22893187310">+228 93 18 73 10</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>Email</h4>
+                                <a href="mailto:senior2604@gmail.com">senior2604@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/senior-nomagnon-277547283/" target="_blank">linkedin.com/in/Senior NOMAGNON</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form action="https://formsubmit.co/senior2604@gmail.com" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Senior NOMAGNON</h3>
+                    <p>Développeur Web & Designer passionné</p>
+                </div>
+                <div class="footer-links">
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Senior NOMAGNON. Tous droits réservés.</p>
+                <p>Conçu avec <i class="fas fa-heart"></i> au Togo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
